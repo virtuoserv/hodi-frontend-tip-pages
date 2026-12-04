@@ -1,0 +1,1 @@
+import{S as e}from"./runtime-core.esm-bundler-Bml_jdMH.js";import{t}from"./create-CO2cwie-.js";var n=t({name:`QSpace`,setup(){let t=e(`div`,{class:`q-space`});return()=>t}});export{n as t};

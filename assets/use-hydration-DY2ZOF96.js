@@ -1,0 +1,1 @@
+import{v as e}from"./reactivity.esm-bundler-DAzdEl6b.js";import{N as t}from"./runtime-core.esm-bundler-Bml_jdMH.js";import{r as n}from"./Platform-B5RgTra2.js";function r(){let r=e(!n.value);return r.value||t(()=>{r.value=!0}),{isHydrated:r}}export{r as t};

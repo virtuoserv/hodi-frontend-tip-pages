@@ -1,0 +1,1 @@
+import{B as e,L as t,X as n,l as r,v as i}from"./runtime-core.esm-bundler-Bml_jdMH.js";import{t as a}from"./QPullToRefresh-DBnMkirx.js";var o=i({__name:`RefreshablePage`,emits:[`refresh`],setup(i,{emit:o}){let s=o;function c(e){s(`refresh`,e)}return(i,o)=>(t(),r(a,{onRefresh:c},{default:n(()=>[e(i.$slots,`default`)]),_:3}))}});export{o as t};

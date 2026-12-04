@@ -1,0 +1,1 @@
+import{t as e}from"./LocalStorage-CF-pU8e2.js";import{$t as t,Qt as n,en as r,in as i,nn as a,rn as o,tn as s,wn as c}from"./index-CLhHosQo.js";var l=c(()=>{e.remove(n),t(),s(e=>{a()===`system`&&r(o(),i(`system`,e))})});export{l as default};

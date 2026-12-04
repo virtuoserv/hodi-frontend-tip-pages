@@ -1,0 +1,1 @@
+import{k as e,r as t}from"./api-FWFjMqbZ.js";import{s as n}from"./credential-storage-DrcUQmKU.js";import{wn as r}from"./index-CLhHosQo.js";var i=r(({app:r})=>{n(),r.config.globalProperties.$axios=e,r.config.globalProperties.$api=t});export{t as api,i as default};
